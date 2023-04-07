@@ -6,23 +6,24 @@
 <h2>a technical writer</h2> 
 
 # Table of Contents
-1. [Technical writing](#Heading-1)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [Table Outline 1](table-outline-1)
+2. [Table Outline 2](#table-outline-2)
+3. [Table Outline 3](#table-outline-3)
 
 
 
-# Heading 1
+# Table outline 1 
 Here is my text: 
 | col1 | col2| col3 |
 --- | --- | ---
 
-## Heading 2
+## Table outline 2
 | col1 | col2| col3 |
 --- | --- | ---
 |col1 text| col2 text| col3 text|
 
 
-### Heading 3 
+### Table outline 3
 | Information type | Description |
 --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
