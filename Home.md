@@ -1,5 +1,14 @@
+
+
+
+
 <h1>I'm Ariela</h1>
 <h2>a technical writer</h2> 
+
+# Table of Contents
+1. [Technical writing](#Heading-1)
+2. [My topic subtitle](#my-topic-subtitle)
+
 
 
 # Heading 1
