@@ -6,7 +6,7 @@
 <h2>a technical writer</h2> 
 
 # Table of Contents
-1. [Table Outline 1](table-outline-1)
+1. [Table Outline 1](#table-outline-1)
 2. [Table Outline 2](#table-outline-2)
 3. [Table Outline 3](#table-outline-3)
 
