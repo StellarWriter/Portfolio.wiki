@@ -19,7 +19,7 @@ Here is my text:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ###Image
-![image]
+![image](https://github.com/StellarWriter/Wikipages/blob/main/Forest_in_Japan-min.jpg)
 
 #### Mail to: 
 
