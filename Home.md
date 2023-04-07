@@ -42,6 +42,12 @@ Here is my text:
 </a>
 </div> 
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=_3UQbzZRJOc">
+<img src="https://img.youtube.com/vi/_3UQbzZRJOc/0.jpg" style="width:100%;">
+</a>
+</div> 
+
 #### Mail to: 
 
 [arielarashty@gmail.com](mailto:arielarashty@gmail.com)
